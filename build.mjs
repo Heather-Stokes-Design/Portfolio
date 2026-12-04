@@ -267,7 +267,7 @@ for (const page of config.pages) {
   used.add(file);
   if (page.draft && LIVE) { console.log(`  ${file}  ->  (draft, not published)`); continue; }
   const { text } = buildPage(page, file, DESIGN);
-  if (!page.draft) built.push({ ...page, text });
+  if (!page.draft && !page.noindex) built.push({ ...page, text });
   console.log(`  ${file}  ->  ${page.route}${page.draft ? "  (DRAFT: preview only)" : ""}`);
 }
 for (const g of config.ignore || []) { const f = findFile(g); if (f) used.add(f); }
