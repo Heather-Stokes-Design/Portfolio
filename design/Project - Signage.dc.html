@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png"><link rel="icon" type="image/png" sizes="100x100" href="images/favicon.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<title>Signage - Heather Stokes</title><meta name="description" content="Creative work driven by strategy and brought to life through design."><meta property="og:title" content="Signage - Heather Stokes"><meta property="og:description" content="Creative work driven by strategy and brought to life through design.">
+<meta property="og:image" content="images/social-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="images/social-share.png">
+<link rel="stylesheet" href="https://use.typekit.net/jys7gci.css">
+<style>body{margin:0;background:#FFFFFF;color:#000000;font-family:"museo-sans",sans-serif;}a{color:#000000;text-decoration:none;}a:hover{color:#FA3420;}</style>
+</helmet>
+<div style="position:relative;z-index:20;background:#FFFFFF;border-bottom:1px solid #000000;font-family:'museo-sans',sans-serif;font-weight:500;">
+    <nav style="display:flex;justify-content:space-between;align-items:center;gap:24px;max-width:1440px;margin:0 auto;padding:14px 40px;box-sizing:border-box;">
+      <a href="Homepage v3.dc.html" style="font-family:'barlow-condensed',sans-serif;font-size:22px;line-height:1.5;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;" style-hover="color:#000000;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;">Heather Stokes</a>
+      <button onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="display:{{ burgerDisp }};align-items:center;justify-content:center;width:44px;height:44px;margin:-6px -10px -6px 0;padding:0;border:none;background:transparent;color:#000000;cursor:pointer;"><svg width="28" height="28" fill="currentColor" viewBox="0 0 256 256"><path d="{{ burgerPath }}"></path></svg></button>
+    <div style="display:{{ linksDisp }};align-items:center;gap:24px;">
+        <a href="Homepage v3.dc.html#work" style="font-size:15px;line-height:1.5;" style-hover="color:#000000;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;">Case studies</a>
+      <a href="About Page.dc.html" style="font-size:15px;line-height:1.5;" style-hover="color:#000000;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;">About</a>
+        <a href="Contact Page.dc.html" style="display:inline-flex;align-items:center;background:#D9D9D9;color:#000000;font-size:15px;line-height:1;padding:10px 16px;border-radius:999px;" style-hover="color:#FFFFFF;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;">Contact</a>
+      </div>
+    </nav>
+  <sc-if value="{{ menuShown }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed;inset:0;z-index:-1;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:80px 40px 40px;box-sizing:border-box;">
+      <a href="Homepage v3.dc.html#work" style="display:flex;align-items:center;min-height:44px;font-size:36px;line-height:1.2;color:#000000;">Case studies</a>
+      <a href="About Page.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:36px;line-height:1.2;color:#000000;">About</a>
+      <a href="Contact Page.dc.html" style="position:absolute;left:40px;right:40px;bottom:40px;display:flex;align-items:center;justify-content:center;min-height:56px;box-sizing:border-box;background:#D9D9D9;color:#000000;font-size:22px;line-height:1;padding:16px 24px;border-radius:999px;">Contact</a>
+    </div>
+  </sc-if>
+</div>
+<div style="max-width:1440px;margin:0 auto;padding:0 40px 40px;box-sizing:border-box;container-type:inline-size;font-family:'museo-sans',sans-serif;font-weight:400;">
+  <div style="display:flex;flex-direction:column;">
+
+    <div style="height:48px;"></div>
+
+    <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding-bottom:32px;">
+      <div style="grid-column:{{ col.left6 }};display:flex;flex-direction:column;align-items:flex-start;gap:10px;">
+        <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FFFFFF;background:#FA3420;padding:2px 4px;">Signage</div>
+        <h1 style="margin: 0; max-width: 570px; font-family: 'farnham-display',serif; font-weight: 300; font-size: 60px; line-height: 1; letter-spacing: -0.01em; text-wrap: pretty">Signage and environments.</h1>
+      </div>
+      <div style="grid-column:{{ col.right6 }};display:flex;flex-direction:column;gap:2px;">
+        <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Summary</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
+          <p style="margin:0;">A selection of trade show booths, event signage and office graphics designed for LandLogic and AECO Innovation Lab.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
+    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+      <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Trade show booths</div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
+        <p style="margin:0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      </div>
+    </div>
+  </div>
+  <img src="img/sig-booth-render.jpg" alt="LandLogic trade show booth with backlit walls and a counter" style="display:block;width:100%;height:auto;">
+  <div style="display:grid;grid-template-columns:{{ col.sigBooth }};gap:24px;margin-top:24px;">
+    <img src="img/sig-booth-expo.jpg" alt="LandLogic booth design with a screen and two counters" style="display:block;width:100%;height:auto;">
+    <img src="img/sig-booth-photo.jpg" alt="Visitors talking at the LandLogic booth at a real estate expo" style="display:block;width:100%;height:auto;">
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
+    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+      <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Event signage</div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
+        <p style="margin:0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      </div>
+    </div>
+  </div>
+  <img src="img/sig-event-backdrops.jpg" alt="AECO Innovation Lab five years of innovation backdrops" style="display:block;width:100%;height:auto;">
+  <div style="display:grid;grid-template-columns:{{ col.three }};gap:24px;margin-top:24px;">
+    <img src="img/sig-event-schedule.jpg" alt="AECO Innovation Lab event schedule sign on a stand" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;">
+    <img src="img/sig-event-logo-wall.jpg" alt="AECO Innovation Lab five years logo step-and-repeat wall" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;">
+    <img src="img/sig-event-tall-signs.jpg" alt="Two tall AECO Innovation Lab and Venture Fund signs" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;">
+  </div>
+  <div style="display:grid;grid-template-columns:{{ col.three }};gap:24px;margin-top:24px;">
+    <img src="img/sig-event-photo-schedule.jpg" alt="Event schedule sign at the AECO Innovation Lab anniversary event" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;">
+    <img src="img/sig-event-photo-networking.jpg" alt="Guests talking in front of AECO Innovation Lab venture backdrops" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;">
+    <img src="img/sig-event-photo-panel.jpg" alt="Panel discussion in front of the AECO Innovation Lab five years backdrop" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;">
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
+    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+      <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Office environments</div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
+        <p style="margin:0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      </div>
+    </div>
+  </div>
+  <img src="img/sig-office-wall-logo.jpg" alt="LandLogic dimensional logo on an office wall" style="display:block;width:100%;height:auto;">
+  <div style="display:grid;grid-template-columns:{{ col.two }};gap:24px;margin-top:24px;">
+    <img src="img/sig-office-glass-wall.jpg" alt="LandLogic glass wall graphics reading Smarter data, Simpler access, Deeper insight" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;">
+    <img src="img/sig-office-conference.jpg" alt="LandLogic chevron graphics on conference room glass doors" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;">
+  </div>
+</div>
+
+<section style="background:#FFFFFF;color:#000000;font-family:'museo-sans',sans-serif;font-weight:400;">
+  <div style="padding:{{ col.moreTop }} 0 64px;">
+    <div style="max-width:1440px;margin:0 auto 24px;padding:0 40px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+      <h2 style="margin:0;font-family:'farnham-display',serif;font-size:clamp(26px,3vw,36px);line-height:1.15;font-weight:500;color:#000000;">More projects</h2>
+      <div style="display:flex;gap:12px;">
+        <button onClick="{{ scrollPrev }}" aria-label="Previous projects" style="all:unset;box-sizing:border-box;width:44px;height:44px;border:1px solid #000000;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#000000;font-family:'museo-sans',sans-serif;font-size:18px;line-height:1;" style-hover="background:#D9D9D9;color:#000000;">←</button>
+        <button onClick="{{ scrollNext }}" aria-label="Next projects" style="all:unset;box-sizing:border-box;width:44px;height:44px;border:1px solid #000000;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#000000;font-family:'museo-sans',sans-serif;font-size:18px;line-height:1;" style-hover="background:#D9D9D9;color:#000000;">→</button>
+      </div>
+    </div>
+    <div ref="{{ cardsRef }}" onScroll="{{ onCardsScroll }}" style="display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding:0 max(40px, calc((100% - 1440px) / 2 + 40px));">
+      <sc-for list="{{ cards }}" as="card" hint-placeholder-count="6">
+        <a href="{{ card.href }}" style="flex:0 0 {{ col.cardW }};scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;color:#000000;">
+          <img src="{{ card.img }}" alt="{{ card.title }}" loading="lazy" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#EDEDED;">
+          <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#000000;">{{ card.title }}</div>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { open: [], vw: window.innerWidth, infoOpen: null };
+  items = [
+    { title: 'How was AI used in this project?', body: 'I used AI throughout this entire project to execute tasks faster and more efficiently. But more importantly, AI enabled me to produce work that would have previously been too costly or difficult, like custom animation in videos. I used AI to supercharge my design, but never to make any decisions for me. The creative decisions are all human.' },
+    { title: 'What limitations did you have with AI?', body: 'As someone who loves to build and follow brand guidelines to the letter, I found it difficult to get AI to follow them as well. I had to put in extra time to ensure it wasn\'t going off track, and I had to rebuild guideline files inside Claude so I could properly control the design. And even then I would find instances of hallucination. As I work more and more with AI, I am finding better ways to control the guidelines.' },
+    { title: 'What was the biggest challenge on this project?', body: 'The biggest challenge was simply that I was embarking on new territory. I had never used AI for motion, I had never tested AI for illustration, and I had never developed a site of this size strictly with AI. Each task was one of discovery!' },
+    { title: 'Are you the solo designer on this project?', body: 'For all the branding elements, I was the solo designer, but I worked with marketing, development and sales to meet business goals and ensure designs were on track.' },
+    { title: 'What has this project taught you?', body: 'In many ways, using so much AI in this project got me very excited. It expanded my skill set dramatically, as I can now work on elements that I didn\'t have the expertise to complete before. No one is an expert in everything, but being able to create animation, videos, websites and illustrations myself, to my own standards, was a dream!' },
+    { title: 'How will AI continue to evolve this brand?', body: 'I am currently working with the larger team to create an entire brand brain, so that non-designers can create high-quality assets that stick much closer to the brand guidelines than they ever did before.' },
+  ];
+  toggle(i) {
+    this.setState(s => ({ open: s.open.includes(i) ? [] : [i] }));
+  }
+  cardsRef = React.createRef();
+  videoRef = (v) => {
+    if (!v) return;
+    v.muted = true; v.loop = true; v.playsInline = true;
+    v.play().catch(() => {});
+  };
+  projects = [{ title: "LandLogic", img: "img/ll-phones-card.jpg", href: "Project - LandLogic.dc.html" }, { title: "AECORN Realty", img: "img/aecorn-card.jpg", href: "Project - AECORN Realty.dc.html" }, { title: "One Ontario", img: "img/oo-brochure-tall.jpg", href: "Project - One Ontario.dc.html" }, { title: "Osler, Hoskin & Harcourt LLP", img: "img/osl-holding-card.jpg", href: "Project - Osler.dc.html" }, { title: "AECO Innovation Lab", img: "img/aeco-cover-card.jpg", href: "Project - AECO Innovation Lab.dc.html" }, { title: "LandLogic Platform", img: "img/llp-imac-card.jpg", href: "Project - LandLogic Platform.dc.html" }, { title: "Smaller project collection", img: "img/sp-collection-card.jpg", href: "Small Projects.dc.html" }];
+  setWidth() {
+    const el = this.cardsRef.current;
+    const n = this.projects.length;
+    if (!el || el.children.length < n * 3) return 0;
+    return el.children[n].offsetLeft - el.children[0].offsetLeft;
+  }
+  margin() {
+    const el = this.cardsRef.current;
+    return Math.max(40, (el.clientWidth - 1440) / 2 + 40);
+  }
+  centerCards() {
+    const el = this.cardsRef.current, w = this.setWidth();
+    if (!w) return;
+    el.scrollLeft = el.children[this.projects.length].offsetLeft - el.children[0].offsetLeft - this.margin();
+  }
+  componentDidMount() {
+    requestAnimationFrame(() => this.centerCards());
+    this.onResize = () => { this.centerCards(); this.setState({ vw: window.innerWidth }); };
+    window.addEventListener('resize', this.onResize);
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
+  onCardsScroll = () => {
+    clearTimeout(this.loopT);
+    this.loopT = setTimeout(() => {
+      const el = this.cardsRef.current, w = this.setWidth();
+      if (!w) return;
+      const base = w - this.margin();
+      if (el.scrollLeft < base - w / 2) el.scrollLeft += w;
+      else if (el.scrollLeft > base + w / 2) el.scrollLeft -= w;
+    }, 120);
+  };
+  scrollCards(dir) {
+    const el = this.cardsRef.current;
+    if (!el || !el.children[0]) return;
+    el.scrollBy({ left: dir * (el.children[0].offsetWidth + 24), behavior: 'smooth' });
+  }
+  acc(a, b) {
+    return this.items.slice(a, b).map((it, j) => {
+      const i = a + j, open = this.state.open.includes(i);
+      return { ...it, open, icon: open ? '−' : '+', rows: open ? '1fr' : '0fr', opacity: open ? 1 : 0, toggle: () => this.toggle(i) };
+    });
+  }
+  renderVals() {
+    const m = this.state.vw < 768;
+    const info = {};
+    ['role','employer','services','audience'].forEach(k => {
+      const open = this.state.infoOpen === k;
+      info[k] = { open, icon: open ? '−' : '+', rows: open ? '1fr' : '0fr', opacity: open ? 1 : 0, toggle: () => this.setState(s => ({ infoOpen: s.infoOpen === k ? null : k })) };
+    });
+    return {
+      burgerDisp: m ? 'inline-flex' : 'none', linksDisp: m ? 'none' : 'flex',
+      menuOpen: !!this.state.menu, menuShown: m && !!this.state.menu,
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu })),
+      burgerPath: this.state.menu ? 'M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z' : 'M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z',
+      info, isMobile: m, isDesktop: !m,
+      col: m ? { left6: '1 / -1', mid3: '1 / -1', right3: '1 / -1', right6: '1 / -1', spacer: '64px', secPad: '32px 0', scopeDisp: 'none', textL: '1 / -1', textR: '1 / -1', noteCol: '1 / -1', noteRow: '2', span4: '1 / -1', span6: '1 / -1', span8: '1 / -1', ar4: '1 / 1', ar6: '3 / 2', ar8: '2 / 1', rowH: 'auto', three: 'minmax(0,1fr)', two: 'minmax(0,1fr)', sigBooth: 'minmax(0,1fr)', accW: '100%', accCols: 'minmax(0,1fr)', accGap: '0', accLeftBorder: 'none', accTitleFlex: '1', accPad: '64px 0 0', moreTop: '32px', cardW: 'calc((100vw - 64px) / 1.5)', copyJustify: 'flex-start', logoOrder: '-1' } : { left6: '1 / span 6', mid3: '7 / span 3', right3: '10 / span 3', right6: '7 / span 6', spacer: '150px', secPad: '64px 0', scopeDisp: 'flex', textL: '1 / span 6', textR: '7 / span 6', noteCol: '1 / span 4', noteRow: '1', span4: 'span 4', span6: 'span 6', span8: 'span 8', ar4: 'auto', ar6: 'auto', ar8: 'auto', rowH: 'calc((100cqw - 24px) / 3)', three: 'repeat(3,minmax(0,1fr))', two: 'repeat(2,minmax(0,1fr))', sigBooth: 'minmax(0,1447fr) minmax(0,815fr)', accW: 'calc((100% - 264px) * 10 / 12 + 216px)', accCols: 'repeat(2,minmax(0,1fr))', accGap: '24px', accLeftBorder: '1px solid #D9D9D9', accTitleFlex: '1', accPad: '64px 0 24px', moreTop: '64px', cardW: 'calc((min(100vw, 1440px) - 80px - 72px) / 3.35)', copyJustify: 'flex-end', logoOrder: '0' },
+      cardsRef: this.cardsRef,
+      onCardsScroll: this.onCardsScroll,
+      cards: [...this.projects, ...this.projects, ...this.projects],
+      videoRef: this.videoRef,
+      scrollPrev: () => this.scrollCards(-1),
+      scrollNext: () => this.scrollCards(1),
+      accordionLeft: this.acc(0, 3),
+      accordionRight: this.acc(3, 6)
+    };
+  }
+}
+</script>
+</body>
+</html>

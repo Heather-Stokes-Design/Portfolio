@@ -115,6 +115,18 @@
       "description": "Brand and event identity for AECO Innovation Lab, a venture lab: an edgy launch identity and an energetic 5th-anniversary upgrade, by designer Heather Stokes."
     },
     {
+      "file": "Project - Signage.dc.html",
+      "route": "/work/signage/",
+      "type": "project",
+      "draft": true,
+      "noindex": true,
+      "client": "LandLogic and AECO Innovation Lab",
+      "title": "Signage - Heather Stokes",
+      "headline": "Signage and environments",
+      "image": "/img/sig-booth-render.jpg",
+      "description": "Trade show booths, event signage and office graphics by designer Heather Stokes."
+    },
+    {
       "file": "Small Projects*.dc.html",
       "route": "/work/small-projects/",
       "type": "collection",
