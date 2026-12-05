@@ -46,7 +46,7 @@
   </div>
 
   <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
-    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+    <div style="grid-column:{{ col.textWide }};display:flex;flex-direction:column;gap:2px;">
       <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Section title</div>
       <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
         <p style="margin:0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
@@ -70,7 +70,7 @@
   </div>
   <img src="img/mcd-brand-board-01.jpg" alt="McDonald's family play wall graphic with pendant lights" style="display:block;width:100%;height:auto;margin-top:24px;">
   <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
-    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+    <div style="grid-column:{{ col.textWide }};display:flex;flex-direction:column;gap:2px;">
       <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Trade show booths</div>
       <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
         <p style="margin:0;">My current company, LandLogic, often needs presence in conferences, trade shows and investor showcases. So I worked with the CEO and stakeholders to define a solution that would work across all locations. I sourced a modular backlit signage company in Toronto. I went to the showroom, met with the owner and discussed production, options, timelines and costs. I then put together a proposal for the CEO for a modular booth that could be rearranged — one situation may need the entire setup, the next might just need one single panel. Once approved, I then designed the entire project and managed production.</p>
@@ -83,7 +83,7 @@
     <img src="img/sig-booth-photo.jpg" alt="Visitors talking at the LandLogic booth at a real estate expo" style="display:block;width:100%;height:auto;">
   </div>
   <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
-    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+    <div style="grid-column:{{ col.textWide }};display:flex;flex-direction:column;gap:2px;">
       <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Event signage</div>
       <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
         <p style="margin:0;">For the company AECO Innovation Lab, I managed the anniversary event materials. This included a variety of large-format pieces. I worked alongside marketing to meet with leadership, define business goals, scope, timelines and budget. I then researched and communicated with suppliers to get estimates. After presenting concepts for approval, I designed and managed production for each piece.</p>
@@ -102,7 +102,7 @@
     <img src="img/sig-event-photo-panel.jpg" alt="Panel discussion in front of the AECO Innovation Lab five years backdrop" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;">
   </div>
   <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
-    <div style="grid-column:{{ col.textL }};display:flex;flex-direction:column;gap:2px;">
+    <div style="grid-column:{{ col.textWide }};display:flex;flex-direction:column;gap:2px;">
       <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Office environment</div>
       <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
         <p style="margin:0;">LandLogic wanted environmental design for the office to give the space a more established, credible presence. I sourced and compared signage suppliers, presented concepts, and managed production for each element. We settled on a large-format acrylic sign and large window clings. This also included office painting and installation. We&#39;ve since moved offices, and I have now started the process over again, this time including a recording studio, kitchen and workspaces (process ongoing).</p>
@@ -214,7 +214,7 @@ class Component extends DCLogic {
       toggleMenu: () => this.setState(s => ({ menu: !s.menu })),
       burgerPath: this.state.menu ? 'M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z' : 'M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z',
       info, isMobile: m, isDesktop: !m,
-      col: m ? { left6: '1 / -1', mid3: '1 / -1', right3: '1 / -1', right6: '1 / -1', spacer: '64px', secPad: '32px 0', scopeDisp: 'none', textL: '1 / -1', textR: '1 / -1', noteCol: '1 / -1', noteRow: '2', span4: '1 / -1', span6: '1 / -1', span8: '1 / -1', ar4: '1 / 1', ar6: '3 / 2', ar8: '2 / 1', rowH: 'auto', three: 'minmax(0,1fr)', two: 'minmax(0,1fr)', sigBooth: 'minmax(0,1fr)', mcdA: 'minmax(0,1fr)', mcdB: 'minmax(0,1fr)', mcdC: 'minmax(0,1fr)', mcdW: 'minmax(0,1fr)', accW: '100%', accCols: 'minmax(0,1fr)', accGap: '0', accLeftBorder: 'none', accTitleFlex: '1', accPad: '64px 0 0', moreTop: '32px', cardW: 'calc((100vw - 64px) / 1.5)', copyJustify: 'flex-start', logoOrder: '-1' } : { left6: '1 / span 6', mid3: '7 / span 3', right3: '10 / span 3', right6: '7 / span 6', spacer: '150px', secPad: '64px 0', scopeDisp: 'flex', textL: '1 / span 6', textR: '7 / span 6', noteCol: '1 / span 4', noteRow: '1', span4: 'span 4', span6: 'span 6', span8: 'span 8', ar4: 'auto', ar6: 'auto', ar8: 'auto', rowH: 'calc((100cqw - 24px) / 3)', three: 'repeat(3,minmax(0,1fr))', two: 'repeat(2,minmax(0,1fr))', sigBooth: 'minmax(0,1447fr) minmax(0,815fr)', mcdA: 'minmax(0,1.4980fr) minmax(0,1.4286fr)', mcdB: 'minmax(0,1.4980fr) minmax(0,0.7778fr)', mcdC: 'minmax(0,0.7779fr) minmax(0,1.2824fr)', mcdW: 'minmax(0,1.5003fr) minmax(0,0.7776fr)', accW: 'calc((100% - 264px) * 10 / 12 + 216px)', accCols: 'repeat(2,minmax(0,1fr))', accGap: '24px', accLeftBorder: '1px solid #D9D9D9', accTitleFlex: '1', accPad: '64px 0 24px', moreTop: '64px', cardW: 'calc((min(100vw, 1440px) - 80px - 72px) / 3.35)', copyJustify: 'flex-end', logoOrder: '0' },
+      col: m ? { left6: '1 / -1', mid3: '1 / -1', right3: '1 / -1', right6: '1 / -1', spacer: '64px', secPad: '32px 0', scopeDisp: 'none', textL: '1 / -1', textWide: '1 / -1', textR: '1 / -1', noteCol: '1 / -1', noteRow: '2', span4: '1 / -1', span6: '1 / -1', span8: '1 / -1', ar4: '1 / 1', ar6: '3 / 2', ar8: '2 / 1', rowH: 'auto', three: 'minmax(0,1fr)', two: 'minmax(0,1fr)', sigBooth: 'minmax(0,1fr)', mcdA: 'minmax(0,1fr)', mcdB: 'minmax(0,1fr)', mcdC: 'minmax(0,1fr)', mcdW: 'minmax(0,1fr)', accW: '100%', accCols: 'minmax(0,1fr)', accGap: '0', accLeftBorder: 'none', accTitleFlex: '1', accPad: '64px 0 0', moreTop: '32px', cardW: 'calc((100vw - 64px) / 1.5)', copyJustify: 'flex-start', logoOrder: '-1' } : { left6: '1 / span 6', mid3: '7 / span 3', right3: '10 / span 3', right6: '7 / span 6', spacer: '150px', secPad: '64px 0', scopeDisp: 'flex', textL: '1 / span 6', textWide: '1 / span 8', textR: '7 / span 6', noteCol: '1 / span 4', noteRow: '1', span4: 'span 4', span6: 'span 6', span8: 'span 8', ar4: 'auto', ar6: 'auto', ar8: 'auto', rowH: 'calc((100cqw - 24px) / 3)', three: 'repeat(3,minmax(0,1fr))', two: 'repeat(2,minmax(0,1fr))', sigBooth: 'minmax(0,1447fr) minmax(0,815fr)', mcdA: 'minmax(0,1.4980fr) minmax(0,1.4286fr)', mcdB: 'minmax(0,1.4980fr) minmax(0,0.7778fr)', mcdC: 'minmax(0,0.7779fr) minmax(0,1.2824fr)', mcdW: 'minmax(0,1.5003fr) minmax(0,0.7776fr)', accW: 'calc((100% - 264px) * 10 / 12 + 216px)', accCols: 'repeat(2,minmax(0,1fr))', accGap: '24px', accLeftBorder: '1px solid #D9D9D9', accTitleFlex: '1', accPad: '64px 0 24px', moreTop: '64px', cardW: 'calc((min(100vw, 1440px) - 80px - 72px) / 3.35)', copyJustify: 'flex-end', logoOrder: '0' },
       cardsRef: this.cardsRef,
       onCardsScroll: this.onCardsScroll,
       cards: [...this.projects, ...this.projects, ...this.projects],
