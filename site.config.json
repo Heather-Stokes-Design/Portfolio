@@ -126,6 +126,17 @@
       "description": "Retail signage for McDonald's Canada, trade show booths, event signage and office graphics by designer Heather Stokes."
     },
     {
+      "file": "Project - McDonald's.dc.html",
+      "route": "/work/mcdonalds/",
+      "type": "project",
+      "draft": true,
+      "client": "McDonald's Canada",
+      "title": "McDonald's - Heather Stokes",
+      "headline": "Lorem ipsum",
+      "image": "/img/mcd-brand-board-02.jpg",
+      "description": "Draft: McDonald's Canada retail signage and environmental graphics by designer Heather Stokes."
+    },
+    {
       "file": "Small Projects*.dc.html",
       "route": "/work/small-projects/",
       "type": "collection",
