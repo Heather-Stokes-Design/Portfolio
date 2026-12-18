@@ -143,15 +143,8 @@
     <img src="img/mcd-brand-board-01.jpg" alt="McDonald's family play wall graphic with smiling kids" style="display:block;width:100%;height:auto;">
   </div>
   <div style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:{{ col.secPad }};">
-    <div style="grid-column:{{ col.textL }};grid-row:1;display:flex;flex-direction:column;gap:2px;">
-      <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Section title</div>
-      <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
-        <p style="margin:0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
-        
-        
-      </div>
-    </div>
-    <div style="grid-column:9 / span 4;grid-row:1;display:{{ col.scopeDisp }};flex-direction:column;gap:2px;">
+    <div style="grid-column:{{ col.noteCol }};grid-row:{{ col.noteRow }};display:flex;flex-direction:column;justify-content:space-between;gap:48px;">
+    <div style="display:{{ col.scopeDisp }};flex-direction:column;gap:2px;">
       <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Process</div>
       <div style="display:flex;flex-direction:column;font-size:14px;font-weight:300;line-height:1.5;color:#767676;">
         <span style="display:flex;align-items:center;gap:5px;"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="#FA3420" viewBox="0 0 256 256" style="flex:none;"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.450,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.870V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"></path></svg>Lorem ipsum dolor</span>
@@ -159,6 +152,19 @@
         <span style="display:flex;align-items:center;gap:5px;"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="#FA3420" viewBox="0 0 256 256" style="flex:none;"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.450,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.870V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"></path></svg>Lorem ipsum dolor</span>
         <span style="display:flex;align-items:center;gap:5px;"><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="#FA3420" viewBox="0 0 256 256" style="flex:none;"><path d="M214.86,180.12a8,8,0,0,1-11,2.74L136,142.13V216a8,8,0,0,1-16,0V142.13L52.12,182.86a8,8,0,1,1-8.23-13.72L112.450,128,43.89,86.86a8,8,0,1,1,8.23-13.72L120,113.870V40a8,8,0,0,1,16,0v73.87l67.88-40.73a8,8,0,1,1,8.23,13.72L143.55,128l68.56,41.14A8,8,0,0,1,214.86,180.12Z"></path></svg>Lorem ipsum dolor</span>
       </div>
+    </div>
+    <div style="display:flex;align-items:flex-start;gap:4px;">
+      <div style="font-size:32px;line-height:1;height:20px;font-weight:500;color:#FA3420;">*</div>
+      <div style="padding-top:1px;font-size:14px;line-height:1.5;font-weight:300;color:#767676;">All mockups represent real, existing assets.</div>
+    </div>
+    </div>
+    <div style="grid-column:{{ col.textR }};grid-row:1;display:flex;flex-direction:column;gap:2px;">
+    <div style="font-size:12px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#FA3420;">Section title</div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;font-weight:500;color:#000000;text-wrap:pretty;">
+        <p style="margin:0;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      
+      
+    </div>
     </div>
   </div>
   <img src="img/mcd-brand-board-02.jpg" alt="McCafé Bakery wall graphic in a restaurant dining room" style="display:block;width:100%;height:auto;">
